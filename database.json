@@ -1,0 +1,67 @@
+{
+  "employees": [
+    {
+      "employeeId": 1,
+      "firstName": "Agnik",
+      "lastName": "Sharma",
+      "email": "agnik.sharma@company.com",
+      "department": "Engineering",
+      "joinDate": "2022-03-15"
+    },
+    {
+      "employeeId": 2,
+      "firstName": "Priya",
+      "lastName": "Das",
+      "email": "priya.das@company.com",
+      "department": "Human Resources",
+      "joinDate": "2021-07-01"
+    },
+    {
+      "employeeId": 3,
+      "firstName": "Rohan",
+      "lastName": "Mehta",
+      "email": "rohan.mehta@company.com",
+      "department": "Finance",
+      "joinDate": "2020-11-20"
+    },
+    {
+      "employeeId": 4,
+      "firstName": "Sneha",
+      "lastName": "Rao",
+      "email": "sneha.rao@company.com",
+      "department": "Marketing",
+      "joinDate": "2023-01-10"
+    },
+    {
+      "employeeId": 5,
+      "firstName": "Vikram",
+      "lastName": "Bose",
+      "email": "vikram.bose@company.com",
+      "department": "Operations",
+      "joinDate": "2019-05-25"
+    }
+  ],
+  "leaves": [],
+  "leaveBalances": [
+    {"balanceId": 1, "employeeId": 1, "leaveType": "Annual", "year": 2026, "totalDays": 18, "usedDays": 3},
+    {"balanceId": 2, "employeeId": 1, "leaveType": "Sick", "year": 2026, "totalDays": 10, "usedDays": 0},
+    {"balanceId": 3, "employeeId": 1, "leaveType": "Casual", "year": 2026, "totalDays": 7, "usedDays": 2},
+    {"balanceId": 4, "employeeId": 2, "leaveType": "Annual", "year": 2026, "totalDays": 18, "usedDays": 5},
+    {"balanceId": 5, "employeeId": 2, "leaveType": "Sick", "year": 2026, "totalDays": 10, "usedDays": 2},
+    {"balanceId": 6, "employeeId": 2, "leaveType": "Casual", "year": 2026, "totalDays": 7, "usedDays": 0},
+    {"balanceId": 7, "employeeId": 3, "leaveType": "Annual", "year": 2026, "totalDays": 18, "usedDays": 0},
+    {"balanceId": 8, "employeeId": 3, "leaveType": "Sick", "year": 2026, "totalDays": 10, "usedDays": 4},
+    {"balanceId": 9, "employeeId": 3, "leaveType": "Casual", "year": 2026, "totalDays": 7, "usedDays": 1},
+    {"balanceId": 10, "employeeId": 4, "leaveType": "Annual", "year": 2026, "totalDays": 18, "usedDays": 2},
+    {"balanceId": 11, "employeeId": 4, "leaveType": "Sick", "year": 2026, "totalDays": 10, "usedDays": 0},
+    {"balanceId": 12, "employeeId": 4, "leaveType": "Casual", "year": 2026, "totalDays": 7, "usedDays": 3},
+    {"balanceId": 13, "employeeId": 5, "leaveType": "Annual", "year": 2026, "totalDays": 18, "usedDays": 7},
+    {"balanceId": 14, "employeeId": 5, "leaveType": "Sick", "year": 2026, "totalDays": 10, "usedDays": 1},
+    {"balanceId": 15, "employeeId": 5, "leaveType": "Casual", "year": 2026, "totalDays": 7, "usedDays": 0}
+  ],
+  "meta": {
+    "nextEmployeeId": 6,
+    "nextLeaveId": 1,
+    "nextBalanceId": 16
+  }
+}
